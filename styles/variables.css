@@ -1,0 +1,18 @@
+:root {
+    --primary-color: #1976d2;
+    --primary-dark: #1565c0;
+    --accent-color: #4285f4;
+    --text-primary: #202124;
+    --text-secondary: #5f6368;
+    --border-color: #dadce0;
+    --bg-color: #f8f9fa;
+    --header-height: 64px;
+    --fetch-bar-height: 56px;
+    --font-family: 'Roboto', sans-serif;
+    --font-mono: 'Noto Sans Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+

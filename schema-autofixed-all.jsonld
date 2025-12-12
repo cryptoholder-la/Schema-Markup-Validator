@@ -1,0 +1,24 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "A2AProtocol",
+      "name": "Hybrid Settlement Layer",
+      "description": "A2A settlement secured by MPC key management.",
+      "layer": "L2",
+      "securityModel": {
+        "@type": "MPCProtocol",
+        "mechanism": "Threshold Signature",
+        "threshold": "5-of-9"
+      },
+      "protocolVersion": "1.0",
+      "supportedNetworks": [
+        "SEPA-INSTANT"
+      ],
+      "currency": "USD",
+      "clearingMechanism": "RTGS"
+    }
+  ]
+}
+</script>
